@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Firecrawl Search Just Replaced a 6000 Line Research Skill · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(3rem, 8vw, 7rem) 0 6rem; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 18ch; margin: 0 0 1.25rem; font-size: clamp(2.6rem, 7vw, 5.7rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <div class="eyebrow">
+      <span class="chip">web-research-skills</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>Firecrawl Search Just Replaced a 6000 Line Research Skill</h1>
+    <div class="source"><span>Firecrawl</span>
+      <a href="https://www.youtube.com/watch?v=FmT6GW-TM2A">Watch source ↗</a>
+    </div>
+    <p>Firecrawl search returns full page Markdown content alongside URLs — unlike standard search tools that return links only. This makes it a powerful single-call research primitive that can replace multi-step scrape-after-search pipelines, and can be composed with specialised APIs (Hacker News Algolia, GitHub Search) run in parallel to produce grounded, signal-rich summaries.</p>
+<h3>Placement</h3>
+<p>Vault topic: web-research-skills. This video demonstrates building a reusable agent research skill using Firecrawl search, directly relevant to AIOS skill design and web research tooling.</p>
+<ul><li>Related: agent-tools</li><li>Related: skill-creation</li><li>Related: parallel-search</li><li>Related: data-sources</li><li>Related: community-signals</li></ul>
+<h3>Findings</h3>
+<ul><li>Firecrawl search returns full Markdown page contents, not just URLs, in one call.</li><li>Works without an API key; free credits available — low barrier for AIOS skills.</li><li>Parallel execution across Firecrawl, Hacker News, and GitHub reduces latency significantly.</li><li>Time-based recency filtering (days → TBS value) enables fresh, scoped research queries.</li><li>Social signals (HN points/comments, GitHub stars) can be captured as grounding metadata.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: The author explicitly notes the demo is not a replacement for the full Last 30 Days skill (6,000 lines, 85 modules), which includes BM25 relevance scoring, de-duplication, and browser-auth social scraping not replicated here.</p>
+<h3>Skillify Opportunities</h3>
+<ul><li>Build a `research-firecrawl` AIOS skill that accepts a topic + days argument, runs Firecrawl search + HN Algolia + GitHub in parallel, and returns a grounded Markdown summary with citations — replicating the core of this demo as an installable Claude Code skill.</li><li>Extend the existing `last30days` skill to optionally swap its default search engine for Firecrawl search, providing richer page content without requiring Brave or Perplexity API keys.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>When instructing AIOS to research a topic, specify: &#x27;Use Firecrawl search (not scrape) to retrieve full page content in one step; supplement with Hacker News Algolia and GitHub Search APIs for community signal and recency.&#x27;</li><li>Add a system prompt note that Firecrawl search supports a `tbs` (time-based search) parameter convertible from a plain &#x27;last N days&#x27; instruction, enabling precise recency scoping without post-filtering.</li></ul>
+<h3>Full Analysis</h3>
+<p>This video demonstrates how Firecrawl&#x27;s search feature — which returns full scraped Markdown content alongside results, not just URLs — can be used as the backbone of a lightweight agent research skill. The author rebuilds the core behaviour of the popular &#x27;Last 30 Days&#x27; skill (by Matt Van Horn) in a fraction of the code, using a simple Bun/TypeScript project invoked via NPX or BunX with no installation required.</p><p>The architecture is instructive for AIOS skill design. Rather than a monolithic pipeline, the skill composes three parallel searches: Firecrawl (for general web), Hacker News via the Algolia API (for community discussion and points/comments signals), and GitHub Search API (for repository activity and star counts). All three run concurrently before results are flattened and handed to the model for summarisation. This pattern — parallel heterogeneous sources, normalised output shape, social signals as metadata — is directly reusable in AIOS research skills.</p><p>A key practical insight is that Firecrawl search works without an API key at a free tier, making it an accessible default for AIOS research tooling that doesn&#x27;t require Brave or Perplexity API keys. The `--scrape-options mainContent:true` flag strips headers and footers, keeping context windows lean. Time-based filtering is handled by converting a plain &#x27;last N days&#x27; argument into a TBS query parameter, enabling scoped recency without post-hoc filtering.</p><p>The author is candid about limits: the demo does not replicate BM25 relevance scoring, de-duplication, or the browser-cookie-based social media scraping that gives Last 30 Days access to gated content like X/Twitter. For AIOS, this suggests Firecrawl search is best positioned as a fast, clean research primitive for open-web sources, complemented by specialised APIs for community platforms rather than browser-auth scraping.</p><p>For AIOS skill builders, the takeaway is clear: Firecrawl search collapses the search-then-scrape two-step into a single call, parallel source composition is a low-effort latency win, and social engagement numbers (stars, upvotes, comment counts) make for richer grounding metadata than URL lists alone.</p>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

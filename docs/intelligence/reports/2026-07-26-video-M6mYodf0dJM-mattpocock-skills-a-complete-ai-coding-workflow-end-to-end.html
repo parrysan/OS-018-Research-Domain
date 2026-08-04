@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>mattpocock/skills: A complete AI Coding workflow, end-to-end · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(3rem, 8vw, 7rem) 0 6rem; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 18ch; margin: 0 0 1.25rem; font-size: clamp(2.6rem, 7vw, 5.7rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <div class="eyebrow">
+      <span class="chip">claude-code-skills</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>mattpocock/skills: A complete AI Coding workflow, end-to-end</h1>
+    <div class="source"><span>Matt Pocock</span>
+      <a href="https://www.youtube.com/watch?v=M6mYodf0dJM">Watch source ↗</a>
+    </div>
+    <p>Matt Pocock&#x27;s 162k-star library proves user-invoked skills loading only 660 tokens for 38 skills outperform bloated auto-loading approaches. The canonical flow—Grill With Docs → Spec → Tickets → Implement → Sub-agent Code Review—solves context window management and self-review bias simultaneously, and is directly adoptable by AIOS&#x27;s engineering skill centre.</p>
+<h3>Placement</h3>
+<ul><li>Primary: claude-code-skills — Core findings about user-invoked skill design, 660-token lightweight loading, and the idea-to-ship flow directly inform how AIOS structures its Claude Code skills for the engineering skill centre.</li><li>Related: spec-driven-development — The Grill→Spec→Tickets→Implement flow is a production-proven spec-first engineering workflow that maps directly onto AIOS&#x27;s spec-driven development practices.</li><li>Related: context-management — The &#x27;smart zone&#x27; concept and per-ticket context window budgeting are directly actionable context management principles for AIOS engineering sessions.</li><li>Related: multi-agent-orchestration — Sub-agent spawning for code review to prevent self-approval bias is a key multi-agent pattern AIOS should encode in its implement workflows.</li><li>Related: skill-centres-architecture — Project-vs-global skill scope, config-driven issue tracker integration, and the structured skill flow are architectural decisions for AIOS skill centre design.</li></ul>
+<h3>Findings</h3>
+<ul><li>User-invoked skills stay lightweight: 38 skills load in only 660 tokens of context.</li><li>Main engineering flow: Grill With Docs → To Spec → To Tickets → Implement → Code Review.</li><li>&#x27;Smart zone&#x27; is below 140k tokens; above this, attention degrades and hallucinations increase.</li><li>Sub-agents for code review prevent self-approval bias when agents review their own output.</li><li>Issue tracker is config-driven: Jira, Linear, GitHub, or local markdown all work via local config.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: The transcript describes Vercel&#x27;s CLI installer as &#x27;kind of broken&#x27; and hints at a future custom replacement — the installation UX may change. The 140k &#x27;smart zone&#x27; threshold is Pocock&#x27;s subjective observation on Claude Opus 4.8 at medium effort, not a universal or model-agnostic benchmark.</p>
+<h3>Skillify Opportunities</h3>
+<ul><li>Build an AIOS-native `grill-with-docs` skill that interviews Phil about an engineering idea before any code is written, updating context.md and ADRs with the shared understanding reached.</li><li>Build a `to-spec` + `to-tickets` skill pair that compresses a grilling session into a structured spec and breaks it into single-session implementation tickets, enabling disciplined multi-session engineering sprints.</li><li>Add a mandatory sub-agent code review step to the AIOS `implement` workflow that reviews output against the original spec AND repo coding standards in a fresh context window, explicitly avoiding self-review.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>Add explicit context-window budget awareness to engineering skill instructions: when the active context approaches 100k tokens, proactively suggest switching to the to-spec/to-tickets flow rather than continuing implementation in the same window.</li><li>Encode the Grill→Spec→Tickets→Implement→Review sequence as the canonical default in the engineering skill centre CLAUDE.md, replacing ad-hoc implement-first patterns that skip shared understanding.</li></ul>
+<h3>Full Analysis</h3>
+<p>Matt Pocock&#x27;s skills library (162k GitHub stars, 7.5M downloads) is one of the most battle-tested examples of production agentic engineering tooling available. This tutorial reveals the core philosophy and the canonical idea-to-ship flow, with direct and immediate implications for AIOS&#x27;s engineering skill centre.</p><p>The most important architectural insight is that skills should be user-invoked, not auto-loading. The entire 38-skill library consumes only 660 tokens of context because each skill activates only on explicit invocation with a minimal self-description. This directly challenges the temptation to load comprehensive instructions into every prompt — lighter is more effective, and it preserves the context budget for actual work. AIOS&#x27;s existing skills already partially follow this pattern; this confirms it as the right direction and argues against any move toward ambient skill loading.</p><p>The canonical engineering flow is Grill With Docs → To Spec → To Tickets → Implement → Code Review. Grill With Docs conducts a structured interview about the developer&#x27;s idea, asking follow-up questions until both the human and agent reach shared understanding, recording findings in context.md and ADRs. If the work spans multiple sessions, &#x27;to spec&#x27; compresses the grilling session into a structured document (problem statement, user stories, implementation decisions), and &#x27;to tickets&#x27; breaks it into single-context-window implementation units. The implement step runs the build and then critically spawns sub-agents for code review — those sub-agents review against both the original spec and coding standards in a clean context, avoiding the self-approval bias that occurs when an agent reviews code it just wrote.</p><p>Context window management is treated as a first-class engineering discipline. Pocock explicitly budgets to stay below 140k tokens — his &#x27;smart zone&#x27; — above which he observes attention degradation and hallucinations. Each ticket is sized to fit within one session, and context is cleared between tickets to maintain quality across a multi-session sprint. This is a concrete operationalisation of context discipline that AIOS should adopt explicitly.</p><p>For Phil&#x27;s engineering skill centre integration: the Grill→Spec→Tickets→Implement→Review flow should become the documented standard engineering workflow. Existing AIOS skills (grill-me, og-eng-ponytail-review, etc.) should be audited against this flow, gaps identified, and the skill centre structured to walk an engineer through each stage in sequence. The config-driven issue tracker approach — supporting any tracker via local configuration — is a good model for AIOS&#x27;s own tool-agnostic philosophy.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>2b96b5281eef0c6ff6d6be6db3750edeaf79b68e</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-07-26_M6mYodf0dJM_claude-code-skills.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>claude-code-skills</h3><p><code>/Users/snoopdog/OG/vault/wiki/claude-code-skills.md</code></p><p>Core findings about user-invoked skill design, 660-token lightweight loading, and the idea-to-ship flow directly inform how AIOS structures its Claude Code skills for the engineering skill centre.</p><ul><li>User-invoked skills stay lightweight: 38 skills load in only 660 tokens of context.</li><li>Main engineering flow: Grill With Docs → To Spec → To Tickets → Implement → Code Review.</li><li>Issue tracker is config-driven: Jira, Linear, GitHub, or local markdown all work via local config.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>spec-driven-development</h3><p><code>/Users/snoopdog/OG/vault/wiki/spec-driven-development.md</code></p><p>The Grill→Spec→Tickets→Implement flow is a production-proven spec-first engineering workflow that maps directly onto AIOS&#x27;s spec-driven development practices.</p><ul><li>Main engineering flow: Grill With Docs → To Spec → To Tickets → Implement → Code Review.</li><li>Issue tracker is config-driven: Jira, Linear, GitHub, or local markdown all work via local config.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>context-management</h3><p><code>/Users/snoopdog/OG/vault/wiki/context-management.md</code></p><p>The &#x27;smart zone&#x27; concept and per-ticket context window budgeting are directly actionable context management principles for AIOS engineering sessions.</p><ul><li>&#x27;Smart zone&#x27; is below 140k tokens; above this, attention degrades and hallucinations increase.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>multi-agent-orchestration</h3><p><code>/Users/snoopdog/OG/vault/wiki/multi-agent-orchestration.md</code></p><p>Sub-agent spawning for code review to prevent self-approval bias is a key multi-agent pattern AIOS should encode in its implement workflows.</p><ul><li>Sub-agents for code review prevent self-approval bias when agents review their own output.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>skill-centres-architecture</h3><p><code>/Users/snoopdog/OG/vault/wiki/skill-centres-architecture.md</code></p><p>Project-vs-global skill scope, config-driven issue tracker integration, and the structured skill flow are architectural decisions for AIOS skill centre design.</p><ul><li>User-invoked skills stay lightweight: 38 skills load in only 660 tokens of context.</li><li>Main engineering flow: Grill With Docs → To Spec → To Tickets → Implement → Code Review.</li><li>Issue tracker is config-driven: Jira, Linear, GitHub, or local markdown all work via local config.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Holy smokes: this agent is amazing! · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(3rem, 8vw, 7rem) 0 6rem; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 18ch; margin: 0 0 1.25rem; font-size: clamp(2.6rem, 7vw, 5.7rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <div class="eyebrow">
+      <span class="chip">multi-agent-orchestration</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>Holy smokes: this agent is amazing!</h1>
+    <div class="source"><span>The Next New Thing</span>
+      <a href="https://www.youtube.com/watch?v=W0r8xrWIYGw">Watch source ↗</a>
+    </div>
+    <p>Buzz puts AI agents and human teammates in the same Slack-like chat so you stop bouncing between apps to get things done. You bring your existing Claude subscription — no extra billing — and can swap the underlying AI model without breaking any of your workflows. The deeper idea is that the tool stack becomes invisible and the work is all that remains.</p>
+<h3>Placement</h3>
+<ul><li>Primary: multi-agent-orchestration — Buzz&#x27;s core architecture treats agents as peers and supports routing tasks across multiple model tiers simultaneously.</li><li>Related: agentic-workflows — Buzz&#x27;s workflow feature — triggers on keywords, schedule-based automation, webhook actions — is a native agentic workflow layer inside a chat UI.</li><li>Related: claude-code-agent-patterns — Buzz passes through Claude subscriptions rather than billing per-API call, and allows model-switching under a persistent agent identity — a significant pattern for cost-aware orchestration.</li><li>Related: solo-operator-stack — Buzz consolidates conversations, projects, code, and agent orchestration into one workspace — directly relevant to the solo-operator need to reduce app-switching overhead.</li><li>Related: agent-tools — Buzz is itself a new category of agent tooling — a workspace-native harness that abstracts the underlying model runtime.</li></ul>
+<h3>Findings</h3>
+<ul><li>Buzz treats AI agents and humans as equal chat participants in a Slack-like interface.</li><li>Existing Claude subscriptions work inside Buzz — no extra per-use API billing on top.</li><li>Buzz Agent lets community members share local compute to run AI models for others.</li><li>Workflow automation triggers tasks based on message keywords, schedules, or webhooks.</li><li>Tasks route to different model tiers automatically — Opus for analysis, Sonnet for simpler work.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: Buzz is in developer preview. Workflows were buggy during the demo, and agent-sharing between teammates failed to work reliably. The &#x27;Buzz Agent&#x27; compute-sharing feature depends on the host machine staying online — a dependency the demo glosses over. Features described may not be stable for production use yet.</p>
+<h3>Skillify Opportunities</h3>
+<ul><li>buzz-workspace-setup: a skill that configures a Buzz workspace with Phil&#x27;s preferred agent stack (Opus for coding and analysis, Sonnet for writing), standard channels by project type, and a daily workflow trigger for monitoring key metrics.</li><li>multi-agent-task-planner: a skill that receives a complex task, breaks it into sub-tasks, assigns each to the right model tier (Opus/Sonnet/Haiku), and outputs a sequenced execution plan before any agent touches the work.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>Add a model-tier routing rule to AIOS: when orchestrating multiple agents, Opus handles decisions and analysis, Sonnet handles writing and data shaping, Haiku handles retrieval and formatting — and the assignment should be explicit, not left to defaults.</li><li>When setting up a new agent communication channel, include Buzz as a candidate alongside Telegram — its subscription passthrough, threading, and mobile app make it preferable for any setup involving human teammates or recurring agent workflows.</li></ul>
+<h3>Full Analysis</h3>
+<p>Think of a group chat on your phone. Now imagine that some of the &#x27;people&#x27; in that chat aren&#x27;t people at all — they&#x27;re AI assistants that can do things for you. Write a blog post. Build an app. Sort through a pile of data. And they sit right alongside your human colleagues, answering messages like anyone else would. That&#x27;s Buzz.</p><p>Jack Dorsey built Twitter. Then he built Square, the card reader you see at market stalls. Now he&#x27;s made this. And it&#x27;s the most sensible-looking approach to working with AI I&#x27;ve come across in a while — not because it&#x27;s flashy, but because it&#x27;s obvious in hindsight. Of course AI tools should live where your conversations already happen.</p><p>The detail that matters most: you can bring your existing Claude subscription. No extra fees on top, no per-message billing. That sounds small but it isn&#x27;t. Most tools that bolt Claude onto the side charge you twice. Buzz doesn&#x27;t. And you can point different AI assistants at different jobs — use the expensive, powerful model for hard thinking; use the cheaper one for sorting and filing. You could switch the underlying AI model entirely and your workflows in Buzz wouldn&#x27;t even notice.</p><p>There&#x27;s also a feature called &#x27;Buzz Agent&#x27; where you share your computer&#x27;s AI processing power with others in your community. Your machine runs a small local AI, other people call on it to get work done. It&#x27;s early and rough around the edges, but the idea is interesting — shared AI infrastructure for communities rather than just big companies.</p><p>Buzz is developer preview, which means it has real rough edges. Automations were glitchy in the demo. Sharing agents between teammates didn&#x27;t work reliably. But the structure is good. It threads conversations properly, something Telegram can&#x27;t do. It has a mobile app. It keeps projects, code, and AI conversations in one place instead of scattered across five different apps. For anyone running AI-first work on their own or with a small team, that consolidation matters more than people tend to admit until they&#x27;ve felt the pain of not having it.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>8ae73499a2a0677c58921d5940e29bbd37f7e7bc</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-07-30_W0r8xrWIYGw_6bd205ba9ccb_multi-agent-orchestration.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>multi-agent-orchestration</h3><p><code>/Users/snoopdog/OG/vault/wiki/multi-agent-orchestration.md</code></p><p>Buzz&#x27;s core architecture treats agents as peers and supports routing tasks across multiple model tiers simultaneously.</p><ul><li>Buzz treats AI agents and humans as equal chat participants in a Slack-like interface.</li><li>Buzz Agent lets community members share local compute to run AI models for others.</li><li>Tasks route to different model tiers automatically — Opus for analysis, Sonnet for simpler work.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>agentic-workflows</h3><p><code>/Users/snoopdog/OG/vault/wiki/agentic-workflows.md</code></p><p>Buzz&#x27;s workflow feature — triggers on keywords, schedule-based automation, webhook actions — is a native agentic workflow layer inside a chat UI.</p><ul><li>Buzz treats AI agents and humans as equal chat participants in a Slack-like interface.</li><li>Workflow automation triggers tasks based on message keywords, schedules, or webhooks.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>claude-code-agent-patterns</h3><p><code>/Users/snoopdog/OG/vault/wiki/claude-code-agent-patterns.md</code></p><p>Buzz passes through Claude subscriptions rather than billing per-API call, and allows model-switching under a persistent agent identity — a significant pattern for cost-aware orchestration.</p><ul><li>Existing Claude subscriptions work inside Buzz — no extra per-use API billing on top.</li><li>Tasks route to different model tiers automatically — Opus for analysis, Sonnet for simpler work.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>solo-operator-stack</h3><p><code>/Users/snoopdog/OG/vault/wiki/solo-operator-stack.md</code></p><p>Buzz consolidates conversations, projects, code, and agent orchestration into one workspace — directly relevant to the solo-operator need to reduce app-switching overhead.</p><ul><li>Buzz treats AI agents and humans as equal chat participants in a Slack-like interface.</li><li>Existing Claude subscriptions work inside Buzz — no extra per-use API billing on top.</li><li>Workflow automation triggers tasks based on message keywords, schedules, or webhooks.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>agent-tools</h3><p><code>/Users/snoopdog/OG/vault/wiki/agent-tools.md</code></p><p>Buzz is itself a new category of agent tooling — a workspace-native harness that abstracts the underlying model runtime.</p><ul><li>Buzz treats AI agents and humans as equal chat participants in a Slack-like interface.</li><li>Existing Claude subscriptions work inside Buzz — no extra per-use API billing on top.</li><li>Buzz Agent lets community members share local compute to run AI models for others.</li><li>Workflow automation triggers tasks based on message keywords, schedules, or webhooks.</li><li>Tasks route to different model tiers automatically — Opus for analysis, Sonnet for simpler work.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>How I Built INSANE WordPress Websites In 20 Minutes (Claude Code) · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(3rem, 8vw, 7rem) 0 6rem; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 18ch; margin: 0 0 1.25rem; font-size: clamp(2.6rem, 7vw, 5.7rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <div class="eyebrow">
+      <span class="chip">vibe-coding</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>How I Built INSANE WordPress Websites In 20 Minutes (Claude Code)</h1>
+    <div class="source"><span>Jono Catliff</span>
+      <a href="https://www.youtube.com/watch?v=Gt8tT-xf6g4">Watch source ↗</a>
+    </div>
+    <p>This video demonstrates a complete Claude Code → WordPress production pipeline: design extraction via Claude Design, brand-consistent page generation in custom PHP, and editable block-builder pages — all orchestrated through conversational prompts. The Nova Mira plugin acts as the WordPress action bridge, filling the role an MCP server would in a more mature agentic stack. Injecting personal tone/humor .md files into the Claude context is a practical pattern for preventing AI-generic output at scale.</p>
+<h3>Placement</h3>
+<ul><li>Primary: vibe-coding — The core workflow is building complete WordPress sites through conversational prompts to Claude Code — no manual coding, just intent expressed in plain language.</li><li>Related: mcp-tool-orchestration — Nova Mira acts as a WordPress bridge plugin enabling Claude Code to take actions inside WordPress — structurally analogous to an MCP tool connector.</li><li>Related: ai-copywriting-workflow — Tone and humor .md context files injected into Claude encode personal voice to prevent AI slop — a repeatable pattern for voice-consistent AI writing.</li><li>Related: on-site-seo — Claude Code is used to fully automate on-page SEO tasks — internal links, external links, keyword density — collapsing what was manual hours into a single prompt.</li><li>Related: agentic-coding — Claude Code acts as the senior engineer throughout, installing plugins, writing custom PHP, updating themes, and building editable Gutenberg/Elementor pages from a single prompt.</li></ul>
+<h3>Findings</h3>
+<ul><li>Claude Design extracts brand kits from screenshots, replicating colors, typography, and spacing across all future pages.</li><li>Nova Mira plugin bridges Claude Code to WordPress, enabling programmatic page, post, and plugin management.</li><li>Custom PHP approach yields pixel-perfect 10/10 sites; Gutenberg/Elementor yields editable but lower-quality pages.</li><li>Tone and humor .md context files injected into Claude prevent AI slop by encoding personal writing voice.</li><li>Claude Code automates on-page SEO — internal links, external links, keyword optimization — in a single prompt.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: The presenter claims Elementor-built pages score &#x27;6.5–7/10&#x27; quality but acknowledges he one-shotted without iteration — the floor/ceiling framing may understate Elementor&#x27;s ceiling with proper prompting. Nova Mira is described as one-directional (Claude → WordPress only), which limits read-back confirmation loops that more mature agentic tool integrations would require.</p>
+<h3>Skillify Opportunities</h3>
+<ul><li>wordpress-page-builder skill: wraps the Nova Mira connection setup, Claude Design brand-kit extraction, and page generation into a single guided workflow — accepts a Dribbble screenshot URL + existing site screenshots and outputs a deployed WordPress page.</li><li>blog-post-voice-injector skill: takes sample writing (emails, LinkedIn posts, past blogs) and outputs a structured tone.md + humor.md context file pair ready to inject into any Claude Code blog-post generation prompt.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>Add a &#x27;WordPress agentic stack&#x27; section to AIOS context noting Nova Mira as the current best bridge between Claude Code and WordPress, with its one-directional limitation flagged — so future agents know to build confirmation loops via page-fetch rather than relying on write acknowledgement alone.</li><li>Add guidance that .md context files (tone, humor, opinions) are the AIOS pattern for encoding personal voice in AI-generated content — agents should proactively offer to create these files when asked to write anything requiring a consistent human voice.</li></ul>
+<h3>Full Analysis</h3>
+<p>This video presents a full-stack Claude Code → WordPress workflow that compresses what was historically a 5–10 hour design and build process into under 30 minutes. The pipeline has three distinct phases: (1) brand extraction using Claude Design, which ingests screenshots of an existing site and outputs a design system capturing colors, typography, spacing, and UI components; (2) visual layout sourcing from Dribbble, where a preferred layout screenshot is attached to guide the page structure; and (3) code generation and deployment via Claude Code, which writes the page and pushes it live into WordPress through the Nova Mira plugin bridge.</p><p>The Nova Mira integration is the critical infrastructure piece. It is a WordPress plugin that accepts instructions from Claude Code and executes them inside WordPress — creating pages, installing plugins, updating themes, modifying navigation bars and footers. In AIOS terms it functions as a domain-specific tool connector, filling the role an MCP server would in a more formal agentic architecture. Its one-directional nature (write-only, no read-back) is a current limitation: agents cannot confirm the rendered state, only that the write was accepted.</p><p>A key design decision surfaced in the video is the quality–editability trade-off: custom PHP output achieves pixel-perfect 10/10 fidelity but requires Claude Code for all subsequent edits; Gutenberg and Elementor output is natively editable by non-technical users but caps around 6–7/10 visual quality. For AIOS this maps directly to the autopilot/copilot framing — the custom PHP path is autopilot (agent owns the artefact), the block-builder path is copilot (human retains edit control).</p><p>The voice-injection pattern is the most transferable AIOS insight. The presenter creates tone.md and humor.md files from sample writing — existing blog posts, emails, LinkedIn content — and instructs Claude to decode the style into reusable heuristics. These files are then referenced in every subsequent content generation prompt, preventing AI-generic output. This is a lightweight, file-based approach to persistent voice that any AIOS content workflow could adopt immediately without needing a vector store or fine-tuning.</p><p>Finally, the on-page SEO automation section demonstrates that Claude Code can collapse a multi-hour manual SEO pass — internal linking, external linking, keyword placement, readability — into a single prompt appended to any content generation request. Combined with the voice injection pattern, this creates a viable one-prompt → publish-ready, voice-consistent, SEO-optimised blog post workflow that scales to high publishing volume without quality degradation.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>2b72ee78fd9fb2affa432c34d3d839b42d1e4cc5</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-07-28_Gt8tT-xf6g4_ff3cce1eb07c_vibe-coding.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>vibe-coding</h3><p><code>/Users/snoopdog/OG/vault/wiki/vibe-coding.md</code></p><p>The core workflow is building complete WordPress sites through conversational prompts to Claude Code — no manual coding, just intent expressed in plain language.</p><ul><li>Claude Design extracts brand kits from screenshots, replicating colors, typography, and spacing across all future pages.</li><li>Nova Mira plugin bridges Claude Code to WordPress, enabling programmatic page, post, and plugin management.</li><li>Custom PHP approach yields pixel-perfect 10/10 sites; Gutenberg/Elementor yields editable but lower-quality pages.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>mcp-tool-orchestration</h3><p><code>/Users/snoopdog/OG/vault/wiki/mcp-tool-orchestration.md</code></p><p>Nova Mira acts as a WordPress bridge plugin enabling Claude Code to take actions inside WordPress — structurally analogous to an MCP tool connector.</p><ul><li>Nova Mira plugin bridges Claude Code to WordPress, enabling programmatic page, post, and plugin management.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>ai-copywriting-workflow</h3><p><code>/Users/snoopdog/OG/vault/wiki/ai-copywriting-workflow.md</code></p><p>Tone and humor .md context files injected into Claude encode personal voice to prevent AI slop — a repeatable pattern for voice-consistent AI writing.</p><ul><li>Tone and humor .md context files injected into Claude prevent AI slop by encoding personal writing voice.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>on-site-seo</h3><p><code>/Users/snoopdog/OG/vault/wiki/on-site-seo.md</code></p><p>Claude Code is used to fully automate on-page SEO tasks — internal links, external links, keyword density — collapsing what was manual hours into a single prompt.</p><ul><li>Claude Code automates on-page SEO — internal links, external links, keyword optimization — in a single prompt.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>agentic-coding</h3><p><code>/Users/snoopdog/OG/vault/wiki/agentic-coding.md</code></p><p>Claude Code acts as the senior engineer throughout, installing plugins, writing custom PHP, updating themes, and building editable Gutenberg/Elementor pages from a single prompt.</p><ul><li>Claude Design extracts brand kits from screenshots, replicating colors, typography, and spacing across all future pages.</li><li>Nova Mira plugin bridges Claude Code to WordPress, enabling programmatic page, post, and plugin management.</li><li>Custom PHP approach yields pixel-perfect 10/10 sites; Gutenberg/Elementor yields editable but lower-quality pages.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

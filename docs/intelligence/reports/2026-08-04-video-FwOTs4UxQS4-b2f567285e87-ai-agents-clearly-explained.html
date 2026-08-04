@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI Agents, Clearly Explained · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(3rem, 8vw, 7rem) 0 6rem; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 18ch; margin: 0 0 1.25rem; font-size: clamp(2.6rem, 7vw, 5.7rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <div class="eyebrow">
+      <span class="chip">agentic-workflows</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>AI Agents, Clearly Explained</h1>
+    <div class="source"><span>Jeff Su</span>
+      <a href="https://www.youtube.com/watch?v=FwOTs4UxQS4">Watch source ↗</a>
+    </div>
+    <p>The single architectural threshold between AI workflow and AI agent is whether a human or an LLM holds the decision-making role over control logic. The ReAct pattern (reason + act) operationalises this: the agent selects tools, observes interim results, and iterates autonomously—removing the human from the control loop while keeping them at the goal-setting layer.</p>
+<h3>Placement</h3>
+<ul><li>Primary: agentic-workflows — The transcript&#x27;s entire structure is the LLM→workflow→agent ladder; findings 1, 2, 3, and 5 map directly to what separates workflows from agents architecturally.</li><li>Related: agent-tools — ReAct&#x27;s &#x27;act&#x27; component and tool selection are the operational expression of agent capability beyond base LLM passivity.</li><li>Related: multi-agent-orchestration — The autonomous self-critique loop—a second LLM evaluating output until criteria are met—is a basic multi-agent orchestration pattern.</li></ul>
+<h3>Findings</h3>
+<ul><li>AI agent = LLM replaces human as decision maker; workflow = human programs the path.</li><li>ReAct (reason + act) is the canonical agent configuration; all agents must reason and act.</li><li>RAG is a workflow sub-pattern—retrieval before generation—not an agent capability per se.</li><li>AI agents autonomously self-critique and iterate outputs until explicit quality criteria are met.</li><li>LLMs are passive and cannot access proprietary data without tools or retrieval layers.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: The transcript compresses ReAct to &#x27;reason + act&#x27;, omitting the standard &#x27;observe&#x27; step that closes the loop. Not a factual error—a deliberate pedagogical compression—but the observe step is load-bearing for AIOS agent design and should not be elided in implementation.</p>
+<h3>Prompt Improvements</h3>
+<ul><li>When classifying a task as workflow vs agent, test: must the LLM choose between paths, or execute a fixed sequence? Path-selection requires agent configuration; fixed sequences are workflows—treat them differently at design time.</li><li>For output quality, design critique-then-iterate as a first-class agent step: spawn a second LLM to evaluate against explicit, enumerated criteria and loop until all pass, rather than leaving quality assessment to the human or to implicit prompt tone.</li></ul>
+<h3>Full Analysis</h3>
+<p>The transcript delivers a rigorous-yet-accessible three-level ladder—LLM, workflow, agent—that maps cleanly onto AIOS architectural decisions. Its sharpest contribution is the definitional boundary: a workflow is a predefined path with a human as control-logic author; an agent promotes the LLM into that decision-making role. The single substitution of human → LLM at the control layer is the architectural inflection point, and everything else follows from it.</p><p>The ReAct framework—reason, act, observe, iterate—surfaces as the canonical agent pattern. For AIOS agent design this maps directly to autopilot mode: Phil sets the goal and quality criteria; the agent selects tools, reasons about approach, acts, observes interim results, and iterates autonomously. Agents built without explicit reason-act-observe cycles tend to collapse back into brittle, hardcoded workflows that fail on novel inputs.</p><p>The autonomous self-critique loop is a practically important AIOS pattern: rather than a human iterating on prompts after unsatisfactory output, the agent spawns a second LLM to evaluate the draft against explicit criteria and loops until they are satisfied. This is multi-agent orchestration in its minimal form. The key design implication is that quality criteria must be encoded explicitly and discretely—not left implicit in system prompt tone—so the critique LLM has a determinate exit condition.</p><p>RAG is correctly demystified as a retrieval-before-generation workflow sub-pattern. It can live inside both workflows and agents depending on who controls the decision logic; conflating RAG with agent capability is a frequent design error that leads to over-engineering pipelines that don&#x27;t actually need autonomous reasoning.</p><p>For AIOS system building, the headline takeaway is goal-level human involvement versus path-level agent autonomy. Phil&#x27;s role is goal-setting and criteria definition; the agent handles tool selection, path reasoning, and iteration. This aligns with the autopilot-copilot distinction in the OS and reinforces that the right place to invest human judgment is in specifying the outcome standard, not in programming the steps.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">failed</span></div><p class="vault-error">vault working tree not clean; aborting</p><div class="vault-grid"></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

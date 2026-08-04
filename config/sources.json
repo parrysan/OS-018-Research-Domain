@@ -67,6 +67,14 @@
         "skills"
       ],
       "target": "res"
+    },
+    {
+      "type": "github",
+      "repo": "https://github.com/kunchenguid",
+      "tags": [
+        "engineering"
+      ],
+      "target": "res"
     }
   ]
 }
