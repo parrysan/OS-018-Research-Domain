@@ -24,4 +24,4 @@
 └── tests/
 ```
 
-Skill-centre home (centre-of-excellence pattern: `~/OG/ai-os/skill-centres.md`). Durable knowledge lives in the vault project page, not in `docs/`.
+Skill-centre home (centre-of-excellence pattern: `~/OG/dev/OS-000-AIOS/docs/skill-centres.md`). Durable knowledge lives in the vault project page, not in `docs/`.

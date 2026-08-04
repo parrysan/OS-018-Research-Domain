@@ -1,7 +1,7 @@
 # Research intelligence architecture — design
 
 **Date**: 2026-07-10 · **Status**: approved by Phil (brainstorm + og-plan-roast) · **Home**: OS-000-RES
-**Instance of**: the generic intelligence loop (`~/OG/ai-os/skill-centres.md` §Intelligence loop).
+**Instance of**: the generic intelligence loop (`~/OG/dev/OS-000-AIOS/docs/skill-centres.md` §Intelligence loop).
 Generalizes `seo-scout-spec.md` from a single-centre scout into the OS-wide research engine.
 
 ## Problem
