@@ -52,7 +52,7 @@
       <span class="chip relevance">HIGH relevance</span>
     </div>
     <h1>Firecrawl Search Just Replaced a 6000 Line Research Skill</h1>
-    <div class="source"><span>Firecrawl</span>
+    <div class="source"><a class="channel-link" href="https://www.youtube.com/channel/UCO60vEm-6WAAtGckVqCi6Vg" target="_blank" rel="noopener">Firecrawl</a>
       <a href="https://www.youtube.com/watch?v=FmT6GW-TM2A">Watch source ↗</a>
     </div>
     <p>Firecrawl search returns full page Markdown content alongside URLs — unlike standard search tools that return links only. This makes it a powerful single-call research primitive that can replace multi-step scrape-after-search pipelines, and can be composed with specialised APIs (Hacker News Algolia, GitHub Search) run in parallel to produce grounded, signal-rich summaries.</p>
@@ -61,7 +61,6 @@
 <ul><li>Related: agent-tools</li><li>Related: skill-creation</li><li>Related: parallel-search</li><li>Related: data-sources</li><li>Related: community-signals</li></ul>
 <h3>Findings</h3>
 <ul><li>Firecrawl search returns full Markdown page contents, not just URLs, in one call.</li><li>Works without an API key; free credits available — low barrier for AIOS skills.</li><li>Parallel execution across Firecrawl, Hacker News, and GitHub reduces latency significantly.</li><li>Time-based recency filtering (days → TBS value) enables fresh, scoped research queries.</li><li>Social signals (HN points/comments, GitHub stars) can be captured as grounding metadata.</li></ul>
-<h3>AIOS Relevance: HIGH</h3>
 <p>Contradictions: The author explicitly notes the demo is not a replacement for the full Last 30 Days skill (6,000 lines, 85 modules), which includes BM25 relevance scoring, de-duplication, and browser-auth social scraping not replicated here.</p>
 <h3>Skillify Opportunities</h3>
 <ul><li>Build a `research-firecrawl` AIOS skill that accepts a topic + days argument, runs Firecrawl search + HN Algolia + GitHub in parallel, and returns a grounded Markdown summary with citations — replicating the core of this demo as an installable Claude Code skill.</li><li>Extend the existing `last30days` skill to optionally swap its default search engine for Firecrawl search, providing richer page content without requiring Brave or Perplexity API keys.</li></ul>
