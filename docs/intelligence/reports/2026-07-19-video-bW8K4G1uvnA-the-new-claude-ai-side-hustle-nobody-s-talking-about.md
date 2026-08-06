@@ -62,3 +62,11 @@ The volume-first thesis aligns with what Phil's earlier Etsy and Everbee researc
 One important caveat: Hostinger Horizons is a paid placement embedded mid-tutorial. The workflow logic connecting an AI storefront builder to Printful is sound regardless of platform, but the specific tool should be evaluated independently. Given Phil's existing Shopify familiarity from Lane 1 client work and Shopify's stronger POD ecosystem, Shopify would likely be the stronger long-term choice.
 
 The SEO step is directly actionable today with no new tooling: Phil can feed a handful of strong Etsy competitor listings into Claude and receive optimised copy for any new product in seconds. This pattern is stable, repeatable, and independent of the rest of the pipeline — a strong candidate for an `og-etsy-listing-seo` skill capture.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `e6012b5`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `ai-system-building`, `ai-tool-generation`, `marketplace-seo`, `print-on-demand`, `solo-operator-leverage`, `volume-business-model`

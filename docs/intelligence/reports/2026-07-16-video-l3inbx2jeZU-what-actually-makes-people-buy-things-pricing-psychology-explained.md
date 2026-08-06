@@ -59,3 +59,11 @@ The pricing-as-quality-signal argument is the most counter-intuitive and therefo
 The second half pivots to AI-augmented persona marketing. The core workflow — pull real customer data into a tool like Outer Signal, build data-grounded personas with LTV weighting, load persona profiles into a Claude project with a structured copywriting prompt, then generate segmented landing page copy and email sequences — is exactly the kind of repeatable AIOS pattern worth encoding. The distinction between 'wellness professional buying for work' vs. 'biohacker buying for self' as a segmentation axis is an unusually clear example of how a single product with two personas needs two fundamentally different value propositions, not two slightly different headlines.
 
 For AIOS, the most durable takeaway is the compound logic: price architecture shapes brand perception → product ladder shapes price architecture → persona segmentation shapes copy → copy drives conversion. Each layer informs the next. Any client brief, Lane 2 product launch, or Shopify build that misses one layer will leak performance at that point. AIOS should treat this as a checklist, not a menu — all four tiers of the product ladder and all major persona segments need to be present before a build is considered strategically complete.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `a4490d8`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `ai-copywriting-workflow`, `claude-project-templates`, `consumer-psychology`, `customer-segmentation`, `pricing-and-persona-strategy`, `product-mix-strategy`

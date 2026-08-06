@@ -62,3 +62,11 @@ A key practical insight is that Firecrawl search works without an API key at a f
 The author is candid about limits: the demo does not replicate BM25 relevance scoring, de-duplication, or the browser-cookie-based social media scraping that gives Last 30 Days access to gated content like X/Twitter. For AIOS, this suggests Firecrawl search is best positioned as a fast, clean research primitive for open-web sources, complemented by specialised APIs for community platforms rather than browser-auth scraping.
 
 For AIOS skill builders, the takeaway is clear: Firecrawl search collapses the search-then-scrape two-step into a single call, parallel source composition is a low-effort latency win, and social engagement numbers (stars, upvotes, comment counts) make for richer grounding metadata than URL lists alone.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `f98a9ee`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `agent-tools`, `community-signals`, `data-sources`, `parallel-search`, `skill-creation`, `web-research-skills`

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI Agents, Clearly Explained · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(1.5rem, 4vw, 3.5rem) 0 6rem; }
+    .breadcrumb { display: inline-block; margin-bottom: 1.5rem; font-size: .85rem;
+      font-weight: 700; text-decoration: none; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 22ch; margin: 0 0 1.25rem; font-size: clamp(1.9rem, 4.5vw, 3.2rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    .reprocessed-banner { margin: 1.25rem 0 0; padding: .6rem .9rem; border-radius: 10px;
+      background: rgba(238,202,37,.18); border: 1px solid var(--honey); font-size: .85rem;
+      font-weight: 700; color: #5c4d02; }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <a class="breadcrumb" href="index.html">&larr; All video reports</a>
+    <div class="eyebrow">
+      <span class="chip">agentic-workflows</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>AI Agents, Clearly Explained</h1>
+    <div class="source"><span>Jeff Su</span>
+      <a href="https://www.youtube.com/watch?v=FwOTs4UxQS4">Watch source ↗</a>
+    </div>
+    <p class="reprocessed-banner">Re-processed on 2026-08-05 — this report was recovered after an earlier failed vault capture.</p>
+    <p>The only structural difference between an AI workflow and an AI agent is whether a human or an LLM occupies the decision-maker role in the control logic. Workflows follow human-defined paths; agents reason to determine their own path, act via tools, and self-iterate autonomously. The ReAct (Reason + Act) framework is the standard configuration for this.</p>
+<h3>Placement</h3>
+<ul><li>Primary: agentic-workflows — Core video topic — the distinction between predefined AI workflows (human controls the logic) and agent-driven decision-making (LLM controls the logic).</li><li>Related: agent-tools — Tools are the action layer in the ReAct framework; video covers tool selection as part of agent reasoning and the Reason+Act cycle.</li><li>Related: verification-loops — The autonomous critic-LLM iteration loop is a concrete self-verification pattern: agent critiques its own output against criteria until they are met.</li></ul>
+<h3>Findings</h3>
+<ul><li>AI workflows follow human-defined predefined paths; agents replace the human decision-maker with an LLM.</li><li>RAG is simply a workflow pattern enabling LLMs to look up information before responding — not a distinct architecture.</li><li>The ReAct framework (Reason + Act) is the canonical AI agent configuration.</li><li>Agents can autonomously iterate using a critic LLM to improve outputs until quality criteria are met.</li><li>LLMs are passive and knowledge-limited; tools and agent control logic extend both constraints.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<h3>Lessons for AIOS</h3>
+<ul><li>autopilot-copilot-projects classification: The workflow-vs-agent distinction maps precisely onto the AIOS copilot/autopilot framing: copilot projects have a human in the control logic; autopilot projects have an LLM in the control logic. The video&#x27;s vocabulary (&#x27;control logic&#x27;, &#x27;decision maker&#x27;) sharpens this distinction operationally. — Update the autopilot-copilot-projects wiki page to reference the workflow/agent control-logic distinction explicitly — it gives Phil a cleaner test for classifying any new project&#x27;s autonomy level.</li><li>verification-loops (self-critique iteration pattern): The autonomous critic-LLM loop is the agent equivalent of human trial-and-error prompt iteration: instead of Phil rewriting prompts until satisfied, the agent spins up a second LLM to evaluate output against criteria and repeats until criteria pass. — Codify a standard critic-LLM loop as the default quality gate in the verification-loops wiki topic — applicable to any AIOS skill that produces a substantial text or content deliverable.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>AIOS prompts for workflow design tasks should ask the agent to explicitly classify whether the LLM or a human is the decision-maker in the control logic, so autonomy level is surfaced rather than left implicit. (transcript: “The one massive change that has to happen in order for this AI workflow to become an AI agent is for me, the human decision maker, to be replaced by an LLM.”)</li><li>For any AIOS skill producing a substantial deliverable, the agent should be prompted to autonomously add a critic-LLM pass rather than waiting for Phil to manually iterate — encoding self-critique as the default loop. (transcript: “An AI agent will be able to do the same thing autonomously. In our example, the AI agent would autonomously add in another LM to critique its own output.”)</li></ul>
+<h3>Full Analysis</h3>
+<p>This video delivers a clean three-level taxonomy — LLMs, AI workflows, AI agents — aimed at non-technical practitioners. For AIOS, its value is not novelty but conceptual sharpness: it supplies a vocabulary that maps precisely onto design decisions being made every time a new AIOS skill or workflow is built.</p><p>The core definitional insight is that the only structural difference between a workflow and an agent is who occupies the decision-maker role in the control logic. In a workflow, a human writes every step, conditional, and tool call. In an agent, an LLM reasons that out in real time. The video makes this concrete by showing the same make.com automation first as a workflow (human-authored steps) and then describing how promoting the LLM to decision-maker converts it into an agent. AIOS is already using this distinction implicitly through the autopilot/copilot framing, but the terms &#x27;control logic&#x27; and &#x27;decision maker&#x27; could give Phil and the AI team a sharper test when classifying new work.</p><p>The ReAct (Reason + Act) framing confirms that the AIOS skill-and-tool pattern is already correctly aligned with the canonical agent model — no architectural change needed. The video&#x27;s demystification of RAG as &#x27;just a workflow that looks things up before answering&#x27; is also useful: it collapses a term that often adds unnecessary mystique when evaluating retrieval patterns inside AIOS research or skill pipelines.</p><p>The most immediately actionable finding is the autonomous self-critique loop. The video describes an agent that spins up a second critic LLM to evaluate its own output against defined quality criteria and iterates until those criteria are met — the autonomous equivalent of Phil manually rewriting a prompt several times. This is a reusable pattern that AIOS should codify as a default quality gate for any skill producing a substantial deliverable: a research brief, a social post, a design spec. Encoding the critic pass into the skill itself shifts the default from &#x27;Phil reviews and corrects&#x27; to &#x27;agent self-corrects; Phil reviews the final output only,&#x27; which is the practical definition of moving from copilot to autopilot on content-generation tasks.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>0ed790af8e4b3e5862481bdc1c921d5696758b4e</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-08-05_FwOTs4UxQS4_dbc335af5454_agentic-workflows.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>agentic-workflows</h3><p><code>/Users/snoopdog/OG/vault/wiki/agentic-workflows.md</code></p><p>Core video topic — the distinction between predefined AI workflows (human controls the logic) and agent-driven decision-making (LLM controls the logic).</p><ul><li>AI workflows follow human-defined predefined paths; agents replace the human decision-maker with an LLM.</li><li>RAG is simply a workflow pattern enabling LLMs to look up information before responding — not a distinct architecture.</li><li>The ReAct framework (Reason + Act) is the canonical AI agent configuration.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>agent-tools</h3><p><code>/Users/snoopdog/OG/vault/wiki/agent-tools.md</code></p><p>Tools are the action layer in the ReAct framework; video covers tool selection as part of agent reasoning and the Reason+Act cycle.</p><ul><li>Agents can autonomously iterate using a critic LLM to improve outputs until quality criteria are met.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>verification-loops</h3><p><code>/Users/snoopdog/OG/vault/wiki/verification-loops.md</code></p><p>The autonomous critic-LLM iteration loop is a concrete self-verification pattern: agent critiques its own output against criteria until they are met.</p><ul><li>LLMs are passive and knowledge-limited; tools and agent control logic extend both constraints.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

@@ -64,3 +64,11 @@ The AXI (Agent-Ergonomic Interface) framework codifies 10 principles — token-e
 Model routing is quota-driven and empirical: Opus-class for complex creative design, GPT 5.6 Soul at extra-high for coordination, medium reasoning for adversarial review, fast models for latency-sensitive tasks. The $200/month subscription tier is insufficient for serious agentic workloads — API pricing would have exceeded $10,000 for his actual monthly usage. He advocates for a 'slow mode' pricing tier for background tasks where latency is irrelevant but token efficiency matters.
 
 The broader thesis for AIOS: SaaS products built for human interfaces will be rebuilt as headless, agent-native services. The category winner will be whoever nails the agent interface first. For AIOS, this reinforces prioritising CLI over MCP where training data coverage is strong, formalising coordinator-crew mate patterns as reusable skill scaffolds, and treating adversarial review gates as standard infrastructure rather than optional extras.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `50f0f55`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `adversarial-code-review`, `agent-ergonomic-tooling`, `llm-model-selection`, `multi-agent-orchestration`, `solo-operator-stack`, `terminal-workflow`

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>The Only Static Ads Tutorial You&#x27;ll Ever Need · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(1.5rem, 4vw, 3.5rem) 0 6rem; }
+    .breadcrumb { display: inline-block; margin-bottom: 1.5rem; font-size: .85rem;
+      font-weight: 700; text-decoration: none; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 22ch; margin: 0 0 1.25rem; font-size: clamp(1.9rem, 4.5vw, 3.2rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    .reprocessed-banner { margin: 1.25rem 0 0; padding: .6rem .9rem; border-radius: 10px;
+      background: rgba(238,202,37,.18); border: 1px solid var(--honey); font-size: .85rem;
+      font-weight: 700; color: #5c4d02; }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  
+    .master-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .9rem; }
+    .chip.master { background: var(--leaf); border-color: var(--leaf); color: #fff; font-weight: 800; }
+    .chip.secondary { opacity: .82; }
+    .chip.pod { background: var(--honey); border-color: var(--honey); color: #332d02; font-weight: 800; margin-left: .4rem; }
+    .tag-divider { border: none; border-top: 1px solid var(--line); margin: 0 0 1.1rem; }
+    .noteworthy { margin-top: 3rem; }
+    .noteworthy ul { list-style: none; padding-left: 0; }
+    .noteworthy li { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; font-style: italic;
+      padding: .6rem 0; border-bottom: 1px dashed var(--line); }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <a class="breadcrumb" href="index.html">&larr; All video reports</a>
+    <div class="master-tags"><span class="chip master">meta-ads</span><span class="chip master">pod</span></div><hr class="tag-divider"><div class="eyebrow">
+      <span class="chip">meta-advertising</span>
+      <span class="chip relevance">HIGH relevance</span><span class="chip secondary">static-ads</span>
+    </div>
+    <h1>The Only Static Ads Tutorial You&#x27;ll Ever Need</h1>
+    <div class="source"><span>Alessio Cordeddu</span>
+      <a href="https://www.youtube.com/watch?v=tNe7Y9YU1y8">Watch source ↗</a>
+    </div>
+    
+    <p>⚠ SAMPLE PAGE (v3, master-tag + noteworthy-phrases mockup) — for layout review only, not a live report or pipeline output. Content is real, reassembled by hand from the actual Static Ads Tutorial transcript.</p>
+<p>Static ads share a compressed 3-layer anatomy — hook, body, CTA — identical to video ads, and their real power comes from stacking 2–3 of 29 validated concept types into a single image. The cheapest creative to produce, they can match or beat video performance when the hook mechanism matches the audience&#x27;s funnel stage.</p>
+<h3>Placement</h3>
+<ul><li>Primary: meta-advertising — All 29 concepts are Meta static ad formats tested across hundreds of e-commerce brands with $500k+ spend.</li><li>Related: static-ads — The entire transcript is a taxonomy of static ad concepts.</li></ul>
+<h3>Findings</h3>
+<ul><li>Static ads share a 3-layer anatomy (hook/body/CTA) with video ads, compressed into one image.</li><li>Stacking 2–3 concepts per ad creates near-infinite combinations.</li><li>Social-first formats (memes, native screenshots, ugly ads) bypass ad-resistance by mimicking organic content.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<h3>Lessons for AIOS</h3>
+<ul><li>og-res-video-yt synthesis prompt: Domain-specific taxonomies are dense enough to warrant a dedicated wiki topic rather than folding into a general one — No action because the current destination-routing logic already creates new topics when a concept is genuinely absent.</li></ul>
+<h3>Full Analysis</h3>
+<p>This transcript delivers a practitioner-tested taxonomy of 29 static ad concepts, organised into seven functional categories, all validated across hundreds of e-commerce brands with over $500k in Meta spend.</p>
+    <section class="noteworthy"><h3>Noteworthy Phrases</h3><ul><li>&ldquo;The claim is the ad.&rdquo; <span class="chip pod">POD</span></li><li>&ldquo;Big pillow wants you blaming your age.&rdquo; <span class="chip pod">POD</span></li><li>&ldquo;please don&#x27;t buy.&rdquo;</li><li>&ldquo;Scarcity is the strongest form of social proof there is.&rdquo;</li></ul></section>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>e184b436e172ab0c49d59e4195372cb29142d8f5</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-08-04_tNe7Y9YU1y8_a39aff241b6d_meta-advertising.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>meta-advertising</h3><p><code>/Users/snoopdog/OG/vault/wiki/meta-advertising.md</code></p><p>All 29 concepts are Meta static ad formats tested across hundreds of e-commerce brands.</p><ul><li>Static ads share a 3-layer anatomy with video ads, compressed into one image.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>

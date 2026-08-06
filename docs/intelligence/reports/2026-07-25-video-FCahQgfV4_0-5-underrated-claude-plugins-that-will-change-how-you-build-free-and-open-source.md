@@ -63,3 +63,11 @@ Two UI resources are covered for front-end work: canvasui.dev (24 free, tweakabl
 On writing, Peter Yang's 'no AI slob' skill enumerates 20+ named patterns that flag AI-generated prose. The recommended integration approach is additive: rather than replacing an existing humanizer skill, merge new patterns into it. This iterative model — versioned skills improved with external resources — is a healthy pattern for maintaining writing quality at scale.
 
 Finally, the 'I Have ADHD' skill addresses structural verbosity in AI replies. Its 10 principles enforce action-first formatting and concise summaries. The presenter's adaptation — a /quick N shortcut returning exactly N action-first bullet points — is a pragmatic convention combining the principle with a concrete UX pattern. Together these five tools represent layered agent quality: safety at the command layer, aesthetics at the UI layer, clarity at the writing layer, and usability at the reply layer.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `8e207bc`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `agent-safety-hooks`, `agentic-coding`, `claude-code-skills`, `frontend-ui-components`, `response-verbosity-control`, `writing-guardrails`

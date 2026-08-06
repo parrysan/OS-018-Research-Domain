@@ -62,3 +62,11 @@ The content section reframes informational content as transactional support rath
 The AI citations section carries the highest signal for AIOS research. Fan-out queries are the internal sub-questions AI search engines (Google AI Overviews, ChatGPT search) ask themselves when decomposing a user query before synthesising an answer. Publishing structured content that directly answers these sub-questions causes the site to be cited in AI-generated responses—an increasingly valuable channel that most competitors are ignoring. The presenter shows a practical loop: find fan-out queries for a seed keyword via Datawise, write content answering each with citations and step guides, then track citation appearances in a brand tracker.
 
 For Phil's context, this four-area framework maps directly onto a productisable Lane 1 service offering: a systematic audit-and-fix workflow that could be delivered to clients as a fixed-scope engagement. It also maps well to a reusable Claude Code skill—input two competitor URLs plus API credentials, output a prioritised action list across all four weakness categories—making it a strong candidate for the AIOS toolkit.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `d313393`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `ai-search-citations`, `backlink-building`, `content-strategy`, `fan-out-queries`, `on-site-seo`, `seo-competitor-analysis`

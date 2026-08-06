@@ -62,3 +62,11 @@ The deep research phase uses Claude Code's research workflow with adversarial ve
 Implementation via OpenSpec generates proposals, system designs, specs, and task lists per epic, then runs sub-agents per phase with a dedicated adversarial review sub-agent after each. The overnight build produced a working MVP with one systemic missing feature: weight input fields for exercises that require them. The presenter attributes this to insufficient time in the spec phase — not to the tooling — reinforcing the pre-build grilling principle.
 
 For AIOS, this workflow maps cleanly onto Phil's operating principles: light PRD operationalises 'think before coding', adversarial research operationalises 'simplicity first' by surfacing unknowns before committing, and vertically-sliced OpenSpec epics operationalise 'surgical changes'. The bug-backlog workflow shown at the end — GitHub issues tagged as bugs, auto-fixed with simulator verification — is a directly buildable AIOS automation pattern worth capturing as a skill.
+
+## Vault Capture
+
+**Status:** committed
+**Commit:** `b83c7bc`
+**Retroactively verified:** 2026-08-05 — this report predates per-page vault-capture tracking; status confirmed directly against vault git history rather than assumed.
+
+**Topics touched:** `ai-app-development-workflow`, `ai-research-methodology`, `generative-ui`, `vibe-coding`

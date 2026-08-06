@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>17 Tricks To Build 10x Faster with Claude · AIOS Research</title>
+  <style>
+    :root {
+      --ink: #172018; --muted: #667068; --paper: #fffef9; --wash: #f1f5ed;
+      --leaf: #109200; --leaf-dark: #0b6505; --line: #dce4d8; --honey: #eeca25;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--wash); }
+    body { margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 0%, rgba(52,199,85,.12), transparent 28rem),
+      linear-gradient(180deg, var(--paper), #f8faf5 70%); font-family: "Avenir Next", Avenir, sans-serif;
+      font-size: 18px; line-height: 1.68; }
+    .mast { border-bottom: 1px solid var(--line); padding: 1rem 1.5rem; }
+    .mast-inner, main { width: min(920px, calc(100% - 2rem)); margin: auto; }
+    .brand { margin: 0; font-size: .76rem; font-weight: 750; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--leaf-dark); }
+    main { padding: clamp(1.5rem, 4vw, 3.5rem) 0 6rem; }
+    .breadcrumb { display: inline-block; margin-bottom: 1.5rem; font-size: .85rem;
+      font-weight: 700; text-decoration: none; }
+    .eyebrow { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.3rem; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.72);
+      padding: .32rem .7rem; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .chip.relevance { background: var(--honey); border-color: var(--honey); color: #332d02; }
+    h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08;
+      letter-spacing: -.025em; text-wrap: balance; }
+    h1 { max-width: 22ch; margin: 0 0 1.25rem; font-size: clamp(1.9rem, 4.5vw, 3.2rem); font-weight: 500; }
+    h2, h3 { margin: 3.8rem 0 1rem; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    .source { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; color: var(--muted);
+      padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+    .reprocessed-banner { margin: 1.25rem 0 0; padding: .6rem .9rem; border-radius: 10px;
+      background: rgba(238,202,37,.18); border: 1px solid var(--honey); font-size: .85rem;
+      font-weight: 700; color: #5c4d02; }
+    a { color: var(--leaf-dark); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    .source-link { display: inline-block; border: 1px solid var(--leaf); border-radius: 999px;
+      padding: .55rem .9rem; text-decoration: none; font-weight: 700; }
+    p { max-width: 70ch; }
+    main > p:first-of-type { font-size: clamp(1.18rem, 2vw, 1.42rem); line-height: 1.55; color: #344037; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .55rem 0; padding-left: .25rem; }
+    li::marker { color: var(--leaf); }
+    code { overflow-wrap: anywhere; font-size: .82em; }
+    .vault-capture { margin-top: 4.5rem; padding-top: .5rem; border-top: 3px solid var(--leaf); }
+    .vault-facts { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+    .vault-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; }
+    .vault-card { background: rgba(255,255,255,.7); border: 1px solid var(--line);
+      border-radius: 14px; padding: 1.1rem; }
+    .vault-card h3 { margin: .3rem 0 .8rem; font-size: 1.35rem; }
+    .vault-action { color: var(--leaf-dark); font-size: .75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: .08em; }
+    .vault-error { color: #9b1c1c; }
+    footer { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.2rem;
+      color: var(--muted); font-size: .8rem; }
+    @media (max-width: 560px) { body { font-size: 16px; } main { padding-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner"><p class="brand">OGANIKO · AIOS Research Skill Centre</p></div></header>
+  <main>
+    <a class="breadcrumb" href="index.html">&larr; All video reports</a>
+    <div class="eyebrow">
+      <span class="chip">claude-code-skills</span>
+      <span class="chip relevance">HIGH relevance</span>
+    </div>
+    <h1>17 Tricks To Build 10x Faster with Claude</h1>
+    <div class="source"><span>Austin Marchese</span>
+      <a href="https://www.youtube.com/watch?v=ZzHB2mPHb2g">Watch source ↗</a>
+    </div>
+    <p class="reprocessed-banner">Re-processed on 2026-08-05 — this report was recovered after an earlier failed vault capture.</p>
+    <p>This video presents a practitioner-validated three-tier framework for Claude Code power use — foundation UX, compounding system design, and orchestration — that exposes three concrete gaps in AIOS: no standard gotchas section in skill templates, no canonical four-block loop schema (trigger → execute → verify → remember), and no per-skill model tiering in frontmatter. The &#x27;middle to middle&#x27; principle offers a crisp operational articulation of where human validation zones must sit, mapping directly to AIOS&#x27;s autopilot/co-pilot boundary.</p>
+<h3>Placement</h3>
+<ul><li>Primary: claude-code-skills — The video&#x27;s core content is a 17-trick framework for professional Claude Code skill authoring: session hooks in skills, per-skill model declarations, scripts embedded in skills, gotchas sections, and loop orchestration skills all directly extend AIOS&#x27;s skill architecture.</li><li>Related: multi-agent-orchestration — Sub-agent model tiering (minimum viable model per task) and the four-block orchestration loop schema both address how AIOS coordinates multiple agents efficiently and cost-effectively.</li><li>Related: verification-loops — The four-block loop pattern requires a dedicated verification skill that emits a pass/fail verdict, and the &#x27;middle to middle&#x27; principle formalises human checkpoints as required gates before downstream automation proceeds.</li><li>Related: self-improving — Gotchas sections that grow with use and workflow history files that surface recurring failures are both self-improvement mechanisms that operate at the skill and automation layer.</li><li>Related: agentic-harness — Session start hooks and auto-approve permission management are harness-level features — they fire before any skill runs and govern the permission envelope for the entire session.</li></ul>
+<h3>Findings</h3>
+<ul><li>Session start hooks fire day-of-week reminders inside Claude Code without switching tools.</li><li>Per-skill model specification lets cheaper models handle simple tasks, cutting costs.</li><li>Embedding scripts in skills separates repetitive from judgment work, saving tokens.</li><li>Orchestration loops need four blocks: trigger, execution skill, goal verification, memory.</li><li>&#x27;Middle to middle&#x27; keeps humans at problem framing and final review only.</li></ul>
+<h3>AIOS Relevance: HIGH</h3>
+<p>Contradictions: The presenter warns that orchestration loops &#x27;can just burn through tokens if you&#x27;re not careful,&#x27; which sits in tension with the same video&#x27;s enthusiasm for sub-agent parallelism. The two techniques compound cost pressure; no unified budgeting heuristic is offered. Additionally, the &#x27;middle to middle&#x27; framing implicitly concedes that fully autonomous end-to-end automation is not yet reliable, which contradicts the aspirational tone of the orchestration-loop section.</p>
+<h3>Lessons for AIOS</h3>
+<ul><li>AIOS skill template (claude-code-skills frontmatter spec): The gotchas-section pattern — a living list of failures appended after each bad run — is validated by Anthropic&#x27;s own team as the primary mechanism by which skills improve over time. AIOS has no standard location for this today. — Add a `## Gotchas` section to the canonical AIOS skill template and update the post-run hook prompt to ask Claude whether any new failure warrants a gotcha entry.</li><li>AIOS orchestration loop schema (agentic-workflows): Loops require four explicitly declared components — trigger, execution skill, goal-verification skill, memory file — not just a looping prompt. The verification step must be a separate skill that emits a binary pass/fail, not an inline judgement. — Define the four-block loop schema as a AIOS standard in the agentic-workflows wiki topic and audit existing AIOS loops against it to identify missing verification or memory blocks.</li><li>AIOS skill frontmatter and llm-model-selection: Each skill should declare a minimum viable model and whether it forks context; running all sub-agents on the session&#x27;s default model wastes budget on tasks a weaker model handles equally well. — Add optional `model:` and `context: fork` fields to the AIOS skill frontmatter spec, document the decision heuristic (would a model from two years ago handle this?), and run the audit prompt from the video against existing AIOS skills.</li></ul>
+<h3>Prompt Improvements</h3>
+<ul><li>AIOS skill templates should include a standard `## Gotchas` section that Claude is instructed to append to after any skill-run failure, turning each failure into a durable improvement. (transcript: “A gotcha is a running list of issues Claude hits when using a specific skill.”)</li><li>AIOS orchestration prompts should require the four-block loop schema to be declared explicitly before any loop is built: trigger, execution skill, goal verification, and memory/history file. (transcript: “I don&#x27;t prompt Claude anymore. My job is to write loops.”)</li><li>AIOS workflow design prompts should require the author to declare human validation zones before any automation step is approved, preventing silent errors from propagating downstream. (transcript: “what are the human validation zones that are critical to get right?”)</li></ul>
+<h3>Full Analysis</h3>
+<p>This video is a dense, practitioner-validated blueprint for professional Claude Code use, structured into three ascending tiers: foundation UX polish, compounding system design, and full orchestration. For AIOS the most actionable insights are concentrated in tiers two and three, where the presenter&#x27;s patterns either validate existing AIOS directions or expose concrete implementation gaps.</p><p>The gotchas-section pattern is the most immediately actionable finding. The presenter notes — citing Anthropic&#x27;s own team — that most production skills began with a few lines and grew better only by accumulating a running list of failures directly in the skill file. AIOS currently has no standard location for this. Adding a `## Gotchas` section to the canonical skill template and wiring a post-run hook to prompt for new entries would make every skill run a compounding improvement event rather than a one-off execution.</p><p>The four-block loop schema reframes orchestration as an engineering discipline rather than a prompting exercise. Boris Cheshirkov&#x27;s dictum — &#x27;I don&#x27;t prompt Claude anymore. My job is to write loops&#x27; — is a strategic signal, not a tactical tip. A loop has four declared components: trigger, execution skill, goal-verification skill (which emits a binary pass/fail verdict), and a memory/history file. AIOS&#x27;s orchestration documentation describes loops at a high level but lacks this explicit schema. Formalising it would make loop construction consistent and auditable across all AIOS projects, and would connect directly to the verification-loops wiki topic.</p><p>The per-skill model tiering insight addresses a cost lever AIOS has not yet systematically exploited. The presenter&#x27;s heuristic — &#x27;could AI from two years ago complete this task?&#x27; — is a fast decision rule for routing simple verification or classification tasks to cheaper models with forked context. AIOS&#x27;s current skill frontmatter has no `model:` field; adding one would allow granular cost control without manual overrides each session.</p><p>Finally, the &#x27;middle to middle&#x27; principle offers a crisp operational definition of where human validation zones must sit: humans frame the problem, AI executes the 95%, humans review before anything goes public. This maps precisely onto AIOS&#x27;s autopilot/co-pilot distinction and reinforces the agent-contracts-need-action-time-gates principle: every declared human validation zone should be backed by a time-gated approval step that blocks downstream automation until the checkpoint is cleared. The video is candid that fully autonomous end-to-end operation is not yet reliable — a useful counterweight to the orchestration enthusiasm elsewhere in the same content.</p>
+    <section class="vault-capture"><h2>Vault Capture</h2><div class="vault-facts"><span class="chip">committed</span> <code>d7b70e1ffd5cffd2077bce8e7ad987c9e31be176</code></div><p><strong>Raw source:</strong> <code>/Users/snoopdog/OG/vault/raw/2026-08-05_ZzHB2mPHb2g_e1eb376d5d91_claude-code-skills.md</code></p><div class="vault-grid"><article class="vault-card"><p class="vault-action">updated</p><h3>claude-code-skills</h3><p><code>/Users/snoopdog/OG/vault/wiki/claude-code-skills.md</code></p><p>The video&#x27;s core content is a 17-trick framework for professional Claude Code skill authoring: session hooks in skills, per-skill model declarations, scripts embedded in skills, gotchas sections, and loop orchestration skills all directly extend AIOS&#x27;s skill architecture.</p><ul><li>Session start hooks fire day-of-week reminders inside Claude Code without switching tools.</li><li>Per-skill model specification lets cheaper models handle simple tasks, cutting costs.</li><li>Embedding scripts in skills separates repetitive from judgment work, saving tokens.</li><li>Orchestration loops need four blocks: trigger, execution skill, goal verification, memory.</li><li>&#x27;Middle to middle&#x27; keeps humans at problem framing and final review only.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>multi-agent-orchestration</h3><p><code>/Users/snoopdog/OG/vault/wiki/multi-agent-orchestration.md</code></p><p>Sub-agent model tiering (minimum viable model per task) and the four-block orchestration loop schema both address how AIOS coordinates multiple agents efficiently and cost-effectively.</p><ul><li>Per-skill model specification lets cheaper models handle simple tasks, cutting costs.</li><li>Orchestration loops need four blocks: trigger, execution skill, goal verification, memory.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>verification-loops</h3><p><code>/Users/snoopdog/OG/vault/wiki/verification-loops.md</code></p><p>The four-block loop pattern requires a dedicated verification skill that emits a pass/fail verdict, and the &#x27;middle to middle&#x27; principle formalises human checkpoints as required gates before downstream automation proceeds.</p><ul><li>Orchestration loops need four blocks: trigger, execution skill, goal verification, memory.</li><li>&#x27;Middle to middle&#x27; keeps humans at problem framing and final review only.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>self-improving</h3><p><code>/Users/snoopdog/OG/vault/wiki/self-improving.md</code></p><p>Gotchas sections that grow with use and workflow history files that surface recurring failures are both self-improvement mechanisms that operate at the skill and automation layer.</p><ul><li>Embedding scripts in skills separates repetitive from judgment work, saving tokens.</li><li>Orchestration loops need four blocks: trigger, execution skill, goal verification, memory.</li></ul></article><article class="vault-card"><p class="vault-action">updated</p><h3>agentic-harness</h3><p><code>/Users/snoopdog/OG/vault/wiki/agentic-harness.md</code></p><p>Session start hooks and auto-approve permission management are harness-level features — they fire before any skill runs and govern the permission envelope for the entire session.</p><ul><li>Session start hooks fire day-of-week reminders inside Claude Code without switching tools.</li></ul></article></div></section>
+    <footer>Transcript-derived research · filed automatically by <strong>og-res-video-yt</strong></footer>
+  </main>
+</body>
+</html>
